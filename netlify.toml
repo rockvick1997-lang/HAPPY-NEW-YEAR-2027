@@ -1,4 +1,0 @@
-[build]
-  publish = "site"
-  # Point the link preview at whatever address the site has
-  command = "sed -i \"s#https://happy-2027.netlify.app#$URL#g\" site/index.html"
