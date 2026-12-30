@@ -29,6 +29,12 @@ An interactive New Year greeting with an astrologer, for iPhone, Android and com
 
 Built by [@rockvick1997-lang](https://github.com/rockvick1997-lang), AI-assisted. The spoken lines use a computer-made voice (Kokoro, Apache 2.0). Planet calculations use Astronomy Engine (MIT, see `THIRD-PARTY.txt`). Fonts: Rozha One, Mukta and Great Vibes (SIL Open Font License). Tune: "Auld Lang Syne", traditional.
 
+## Contributing
+
+Ideas, fixes and translations are welcome. Start with [CONTRIBUTING.md](CONTRIBUTING.md), or [open an issue](https://github.com/rockvick1997-lang/HAPPY-NEW-YEAR-2027/issues/new/choose).
+
+The parts are in `src/`, and `python3 build.py` joins them into `index.html`.
+
 ## Permission
 
-You are welcome to open the greeting and share its link. Please do not copy or reuse the code: all rights reserved, see [LICENSE](LICENSE).
+You are welcome to open the greeting and share its link. You may fork the project to suggest improvements. Please do not republish or reuse it anywhere else: see [LICENSE](LICENSE).
