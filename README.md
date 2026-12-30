@@ -2,9 +2,9 @@
 
 An interactive New Year greeting with an astrologer, for iPhone, Android and computers.
 
-**[Open it](https://rockvick1997-lang.github.io/HAPPY-NEW-YEAR-2027/)**, turn your sound on, and light the lamp.
+**[Open it](https://happy-2027.netlify.app/)**, turn your sound on, and light the lamp.
 
-![An astrologer in a saffron turban sits between brass lamps under a zodiac wheel](preview.jpg)
+![An astrologer in a saffron turban sits between brass lamps under a zodiac wheel](site/preview.jpg)
 
 ## What it does
 
@@ -26,7 +26,7 @@ An interactive New Year greeting with an astrologer, for iPhone, Android and com
 
 ## Credits
 
-Built by [@rockvick1997-lang](https://github.com/rockvick1997-lang), AI-assisted. The spoken lines use a computer-made voice (Kokoro, Apache 2.0). Planet calculations use Astronomy Engine (MIT, see `THIRD-PARTY.txt`). Fonts: Rozha One, Mukta and Great Vibes (SIL Open Font License). Tune: "Auld Lang Syne", traditional.
+Built by [@rockvick1997-lang](https://github.com/rockvick1997-lang), AI-assisted. The spoken lines use a computer-made voice (Kokoro, Apache 2.0). Planet calculations use Astronomy Engine (MIT, see `site/THIRD-PARTY.txt`). Fonts: Rozha One, Mukta and Great Vibes (SIL Open Font License). Tune: "Auld Lang Syne", traditional.
 
 ## Permission
 
